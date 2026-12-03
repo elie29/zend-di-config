@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file, in reverse 
 
 ## [11.0.0+] - PHP 8.3 & Modern Tooling Era
 
-### V11.0.0 - TBD
+### V11.0.0 - 2026-12-03
 
 - **Major upgrade:** Drop PHP 8.2 support; require PHP 8.3 minimum (`^8.3`)
 - Upgrade `laminas/laminas-stdlib` constraint to `^3.22` (`3.22.0`)
