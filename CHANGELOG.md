@@ -2,9 +2,19 @@
 
 All notable changes to this project will be documented in this file, in reverse chronological order by release.
 
-## [10.0.0+] - PHP 8.2 & Modern Tooling Era
+## [11.0.0+] - PHP 8.3 & Modern Tooling Era
 
-### V10.0.6 - TBD
+### V11.0.0 - TBD
+
+- **Major upgrade:** Drop PHP 8.2 support; require PHP 8.3 minimum (`^8.3`)
+- Upgrade `laminas/laminas-stdlib` constraint to `^3.22` (`3.22.0`)
+- Upgrade `phpunit/phpunit` to `^12.0` (`12.5.45`) and update `phpunit.xml.dist` schema
+- Update `phpro/grumphp` (`2.27.2`), `composer.lock` dependencies (resolving 5 Symfony security advisories), and `composer.phar`
+- Update CI workflow matrix (`8.3`, `8.4`, `8.5`) and documentation
+
+---
+
+## [10.0.0+] - PHP 8.2 & Modern Tooling Era
 
 ### V10.0.5 - 2026-09-18
 

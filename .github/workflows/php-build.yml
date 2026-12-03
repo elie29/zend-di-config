@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        php-versions: [ '8.2', '8.3', '8.4', '8.5' ]
+        php-versions: [ '8.3', '8.4', '8.5' ]
 
     steps:
       - uses: actions/checkout@v7
@@ -32,8 +32,8 @@ jobs:
       - name: Launch test unit in coverage mode
         run: composer test-coverage
 
-      - name: Publish coveralls report for PHP 8.2
-        if: matrix.php-versions == '8.2'
+      - name: Publish coveralls report for PHP 8.3
+        if: matrix.php-versions == '8.3'
         env:
           COVERALLS_REPO_TOKEN: ${{ secrets.COVERALLS_REPO_TOKEN }}
         run: |

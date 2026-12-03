@@ -54,7 +54,7 @@ Delegators wrap services via closure-based factories ([Config.php#L149-165](../s
 ## Testing Patterns
 
 All tests follow a consistent structure:
-- **Base class**: `PHPUnit\Framework\TestCase` (PHPUnit 11.x)
+- **Base class**: `PHPUnit\Framework\TestCase` (PHPUnit 12.x)
 - **Helper method**: Each test file implements `private function getContainer(array $config): ContainerInterface` that instantiates `new ContainerFactory()(new Config($config))`
 - **Test organization**: Separate test files by service type:
   - [ConfigTest.php](../tests/ConfigTest.php) - core configuration behavior, compiler, caching, general features
@@ -109,7 +109,7 @@ composer cover  # Opens localhost:5001
 
 ## Key Constraints
 
-- **PHP 8.2+ required** with strict types (`declare(strict_types=1)` everywhere)
+- **PHP 8.3+ required** with strict types (`declare(strict_types=1)` everywhere)
 - **Namespace**: `Elie\PHPDI\Config` (changed from `Zend\DI\Config` in v4.0)
 - **No mixing definition types**: Each service name should appear in only ONE of services/factories/invokables/autowires/aliases
 - **Factory return values**: Factories must return actual service instances, not service names

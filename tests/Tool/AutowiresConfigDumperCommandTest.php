@@ -13,6 +13,7 @@ use Exception;
 use Laminas\Stdlib\ConsoleHelper;
 use org\bovigo\vfs\vfsStream;
 use org\bovigo\vfs\vfsStreamDirectory;
+use PHPUnit\Framework\Attributes\AllowMockObjectsWithoutExpectations;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Psr\Container\ContainerExceptionInterface;
@@ -123,6 +124,7 @@ class AutowiresConfigDumperCommandTest extends TestCase
      * @throws NotFoundExceptionInterface
      * @throws Exception
      */
+    #[AllowMockObjectsWithoutExpectations]
     public function testCliIntegrationAddsUserManagerToAutowires(): void
     {
         // Use a real ConsoleHelper for integration

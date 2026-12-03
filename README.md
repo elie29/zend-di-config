@@ -44,7 +44,7 @@ $container = (new ContainerFactory())(
 [zend-phpdi-config](https://packagist.org/packages/elie29/zend-phpdi-config) acts as a bridge to configure a PSR-11
 compatible [PHP-DI](https://php-di.org) container using service manager configuration.
 
-**Requirements:** PHP 8.2 or higher
+**Requirements:** PHP 8.3 or higher
 
 It can be used with [Laminas](https://getlaminas.org/) and [Mezzio](https://docs.mezzio.dev/) starting from v10.0.0
 
